@@ -1,5 +1,7 @@
 Welcome to the CP-Management-System wiki!
-Group 11
+
+
+Group 11 - Team Members.
 Ali Rafiq, 17100110
 Muazzam Assani, 17100198
 M. Harris Mansur, 17100106
